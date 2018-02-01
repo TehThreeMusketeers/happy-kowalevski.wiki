@@ -32,7 +32,7 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ### Missing Auth Token Header
 
