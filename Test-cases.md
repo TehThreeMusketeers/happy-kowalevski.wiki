@@ -1,12 +1,14 @@
 ## Create Account - POST /api/v1/accounts/
 
 ### Valid JSON
-```curl -iv --raw -X POST http://localhost:8000/api/v1/accounts/ -H "Content-Type: application/json" -d '{
+```
+curl -iv --raw -X POST http://localhost:8000/api/v1/accounts/ -H "Content-Type: application/json" -d '{
 	"email":"sick@email.com",
 	"password":"awesome",
 	"first_name" :" the",
 	"last_name" :" dude"
-}```
+}
+```
 Request:
 ```
 POST /api/v1/accounts/ HTTP/1.1
