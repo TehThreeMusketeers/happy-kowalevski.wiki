@@ -12,7 +12,7 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ### Missing HTTP Basic Auth header
 
@@ -22,7 +22,7 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ### Missing Auth Token Header
 
@@ -42,9 +42,9 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
-### Missing Auth Token Heaer
+### Missing Auth Token Header
 
 ## Get Devices with ID's - GET /api/v1/devices/
 
@@ -52,7 +52,7 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ### Missing Auth Token Heaer
 
@@ -62,6 +62,6 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ### Missing Auth Token Heaer
