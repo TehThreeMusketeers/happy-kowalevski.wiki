@@ -4,7 +4,7 @@
 
 ### Invalid JSON
 
-### Missing JSON property
+### Missing JSON property
 
 ## Login - POST /api/v1/accounts/session/
 
