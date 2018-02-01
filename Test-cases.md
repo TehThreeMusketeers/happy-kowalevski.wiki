@@ -110,6 +110,40 @@ Vary: Accept
 ```
 
 ### Missing JSON property
+Request:
+```
+POST /api/v1/accounts HTTP/1.1
+Host: localhost:8000
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: bf20408a-2f8d-06c8-a482-0cbc0efd6fbf
+
+{
+	"email":"sick@email1.com",
+	"password":"awesome"
+}
+```
+Response:
+```
+HTTP/1.1 400 Bad Request
+Server: nginx/1.11.6
+Date: Thu, 01 Feb 2018 11:25:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 49
+Connection: keep-alive
+X-Frame-Options: SAMEORIGIN
+Allow: POST, OPTIONS
+Vary: Accept
+
+{  
+   "last_name":[  
+      "This field is required."
+   ],
+   "first_name":[  
+      "This field is required."
+   ]
+}
+```
 
 ## Login - POST /api/v1/accounts/session/
 
