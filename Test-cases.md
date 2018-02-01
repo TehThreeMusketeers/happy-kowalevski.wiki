@@ -1,5 +1,4 @@
-## Create Account
-POST /api/v1/accounts/
+## Create Account - POST /api/v1/accounts/
 
 ### Valid JSON
 
@@ -7,8 +6,7 @@ POST /api/v1/accounts/
 
 ### Missing JSON property
 
-## Login
-POST /api/v1/accounts/session/
+## Login - POST /api/v1/accounts/session/
 
 ### Valid JSON
 
@@ -18,8 +16,7 @@ POST /api/v1/accounts/session/
 
 ### Missing HTTP Basic Auth header
 
-## Create Device Type
-POST /api/v1/devices/types/
+## Create Device Type - POST /api/v1/devices/types/
 
 ### Valid JSON
 
@@ -29,8 +26,7 @@ POST /api/v1/devices/types/
 
 ### Missing Auth Token Header
 
-## Get Device Types with ID's
-GET /api/v1/devices/types/
+## Get Device Types with ID's - GET /api/v1/devices/types/
 
 ### Valid JSON
 
@@ -40,8 +36,7 @@ GET /api/v1/devices/types/
 
 ### Missing Auth Token Header
 
-## Create Device
-POST /api/v1/devices/
+## Create Device - POST /api/v1/devices/
 
 ### Valid JSON
 
@@ -51,8 +46,7 @@ POST /api/v1/devices/
 
 ### Missing Auth Token Heaer
 
-## Get Devices with ID's
-GET /api/v1/devices/
+## Get Devices with ID's - GET /api/v1/devices/
 
 ### Valid JSON
 
@@ -62,8 +56,7 @@ GET /api/v1/devices/
 
 ### Missing Auth Token Heaer
 
-## Get specific Device by ID
-GET /api/v1/devices/{id}/
+## Get specific Device by ID - GET /api/v1/devices/{id}/
 
 ### Valid JSON
 
