@@ -37,49 +37,69 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
     - Add 'DeviceCondition' objects, which will have an owning device.
     - A DeviceCondition and associated Action will be deserialized from the following JSON
       ```
-      {
-         "name" : "TriggerName",
-         "conditions": [
-           {
-              "type" : "sound",
-              "operator" : "<",
-              "value" : 30,
-              "valueType" : "integer",
-              "condition" : {
-                "type" : "light",
-                "operator" : ">=",
-                "value" : 20,
-                "valueType" : "integer",
-              }
-           },
-           {
-              "type" : "humid",
-              "operator" : "=",
-              "value" : 20,
-              "valueType" : "integer"
-           }
-         ],
-         "actions" : [
-           {
-              "url" : "http://twitter.com/api/send/my/tweet",
-              "method" : "post",
-              "params" : [
-                {
-                  "body" : "Oh my god a thing happened!"
-                }
-              ]
-           },
-           {
-              "function" : "turnOnFan",
-              "params" : [
-                {
-                  "name" : "setLevel",
-                  "value" : 30
-                }
-              ]
-           }
+{  
+   "name":"TriggerName",
+   "conditions":[  
+      {  
+         "type":"sound",
+         "operator":"<",
+         "value":30,
+         "valueType":"integer",
+         "condition":{  
+            "type":"light",
+            "operator":">=",
+            "value":20,
+            "valueType":"integer",
+            "actions":[  
+               {  
+                  "url":"http://twitter.com/api/send/my/tweet",
+                  "method":"post",
+                  "params":[  
+                     {  
+                        "body":"Oh my god a thing happened!"
+                     }
+                  ]
+               },
+               {  
+                  "function":"turnOnFan",
+                  "params":[  
+                     {  
+                        "name":"setLevel",
+                        "value":30
+                     }
+                  ]
+               }
+            ]
+         }
+      },
+      {  
+         "type":"humid",
+         "operator":"=",
+         "value":20,
+         "valueType":"integer",
+         "actions":[  
+            {  
+               "url":"http://twitter.com/api/send/my/tweet",
+               "method":"post",
+               "params":[  
+                  {  
+                     "body":"Oh my god a thing happened!"
+                  }
+               ]
+            },
+            {  
+               "function":"turnOnFan",
+               "params":[  
+                  {  
+                     "name":"setLevel",
+                     "value":30
+                  }
+               ]
+            }
          ]
       }
+   ]
+}
       ```
     - When a DeviceCondition is met, its associated action needs to be executed
       - The photon will fire an event with the JSON - including the associated actions - it was initially configured with. 
