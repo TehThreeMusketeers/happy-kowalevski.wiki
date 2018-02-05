@@ -36,7 +36,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
   - We need a list of conditions for a given device
     - Add 'DeviceCondition' objects, which will have an owning device.
     - A DeviceCondition and associated Action will be deserialized from the following JSON
-      ```
+    ```
     {  
        "name":"TriggerName",
        "conditions":[  
@@ -101,7 +101,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
        ]
     }
 
-      ```
+    ```
     - When a DeviceCondition is met, its associated action needs to be executed
       - The photon will fire an event with the JSON - including the associated actions - it was initially configured with. 
       - This event will include the device's ID
