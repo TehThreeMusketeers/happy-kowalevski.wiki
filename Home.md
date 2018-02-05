@@ -30,7 +30,8 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
   - Add ability to refresh particle access token once logged in (not urgent)
 
 - Monitor variables for given device types 
-  - Add exposed variables to deviceTypes object
+  - Add 'ExposedVariables' to 'deviceTypes' object. These will only be used for historical data.
+  - For each device of given type, we want to poll exposed variables every 15 minutes and store the result
   - We need a list of conditions for a given device
     - Add 'DeviceCondition' objects, which will have an owning device.
     - A DeviceCondition and associated Action will be deserialized from the following JSON
@@ -79,9 +80,11 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
          ]
       }
       ```
-  - For each device of given type, we want to poll trigger variables every 15 minutes (?? webhooks ??)
-  - When a DeviceCondition is met, its associated action needs to be executed
-    - This action could be a function on the photon, or a third party API call.
+    - When a DeviceCondition is met, its associated action needs to be executed
+      - The photon will fire an event with the JSON - including the associated actions - it was initially configured with. 
+      - This event will include the device's ID
+      - The particle cloud will then call an endpoint on the django server that will handle the event
+      - The django server will go through all actions in the list and make the appropriate calls.
 
 - Monitor third party APIs
   - A user should be able to select public data streams, e.g. twitter, to act as triggers
