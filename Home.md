@@ -88,5 +88,9 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 - Monitor third party APIs
   - A user should be able to select public data streams, e.g. twitter, to act as triggers
-  - A user 
+    - This is simpler conceptually
+      - The django server will have a list of PublicConditions with associated actions
+      - A PublicCondition will have a similar structure to the DeviceCondition. It will be user specific. And have a list of associated devices.
+      - When a PublicCondition is met, its associated Action or Actions will be executed 
+        - These will just be pointers to functions on the devices associated with it.
 
