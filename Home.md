@@ -29,7 +29,8 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
   - Add ability to fetch particle access token once logged in
   - Add ability to refresh particle access token once logged in (not urgent)
 
-- Monitor variables for given device types 
+- Add event system, and historical data
+  - Add integration to flash code onto a device once a specific deviceType has been selected.
   - Add 'ExposedVariables' to 'deviceTypes' object. These will only be used for historical data.
   - For each device of given type, we want to poll exposed variables every 15 minutes and store the result
   - We need a list of conditions for a given device
