@@ -22,3 +22,68 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 `POST /api/v1/devices/types/` - creates a DeviceType (global at the moment, won't be in future)
 
 `GET /api/v1/devices/types/` - gets a list of DeviceTypes 
+
+## Roadmap
+
+- From last sprint:
+  - Add ability to fetch particle access token once logged in
+  - Add ability to refresh particle access token once logged in (not urgent)
+
+- Monitor variables for given device types 
+  - Add exposed variables to deviceTypes object
+  - We need a list of conditions for a given device
+    - Add 'DeviceCondition' objects, which will have an owning device.
+    - A DeviceCondition and associated Action will be deserialized from the following JSON
+      ```
+      {
+         "name" : "TriggerName",
+         "conditions": [
+           {
+              "type" : "sound",
+              "operator" : "<",
+              "value" : 30,
+              "valueType" : "integer",
+              "condition" : {
+                "type" : "light",
+                "operator" : ">=",
+                "value" : 20,
+                "valueType" : "integer",
+              }
+           },
+           {
+              "type" : "humid",
+              "operator" : "=",
+              "value" : 20,
+              "valueType" : "integer"
+           }
+         ],
+         "actions" : [
+           {
+              "url" : "http://twitter.com/api/send/my/tweet",
+              "method" : "post",
+              "params" : [
+                {
+                  "body" : "Oh my god a thing happened!"
+                }
+              ]
+           },
+           {
+              "function" : "turnOnFan",
+              "params" : [
+                {
+                  "name" : "setLevel",
+                  "value" : 30
+                }
+              ]
+           }
+         ]
+      }
+      ```
+  - For each device of given type, we want to poll trigger variables every 15 minutes (?? webhooks ??)
+  - When a DeviceCondition is met, its associated action needs to be executed
+    - This action could be a function on the photon, or a third party API call.
+
+- Monitor third party APIs
+  - A user should be able to select public data streams, e.g. twitter, to act as triggers
+  - A user 
+
