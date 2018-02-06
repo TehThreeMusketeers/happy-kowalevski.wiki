@@ -156,7 +156,7 @@ Here is an example of a trigger description:
 - An 'Event' in the eyes of the particle cloud, is simply a webhook:
   - The device throws an event with some data
   - The particle cloud sees this event, and calls a third party API with the associated data
-  - In our case, this third party API will be an endpoint on the django server
+  - In our case, this third party API will be an endpoint on our django server
   - This endpoint will receive the Action JSON, and the device's ID
     - This should be enough information to call any third party API's as a result of the device's event
     - It can also send a push notification to the owner's mobile app
