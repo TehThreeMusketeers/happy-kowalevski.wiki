@@ -38,4 +38,106 @@ Now, onto deviceTypes...
 - This description will be deserialized and saved with the device on the django server. It will also check any local functions called by trigger actions are available on the device it is associated with.
 
 ### Trigger Description 
- 
+
+Here is an example of a trigger description: 
+
+    ```
+    {  
+       "name":"TriggerName",
+       "conditions":[  
+          {  
+             "type":"sound",
+             "operator":"<",
+             "value":30,
+             "valueType":"integer",
+             "condition":{  
+                "type":"light",
+                "operator":">=",
+                "value":20,
+                "valueType":"integer",
+                "actions":[  
+                   {  
+                      "url":"http://twitter.com/api/send/my/tweet",
+                      "method":"post",
+                      "params":[  
+                         {  
+                            "body":"Oh my god a thing happened!"
+                         }
+                      ]
+                   },
+                   {  
+                      "function":"turnOnFan",
+                      "params":[  
+                         {  
+                            "name":"setLevel",
+                            "value":30
+                         }
+                      ]
+                   }
+                ]
+             }
+          },
+          {  
+             "type":"humid",
+             "operator":"=",
+             "value":20,
+             "valueType":"integer",
+             "actions":[  
+                {  
+                   "url":"http://twitter.com/api/send/my/tweet",
+                   "method":"post",
+                   "params":[  
+                      {  
+                         "body":"Oh my god a thing happened!"
+                      }
+                   ]
+                },
+                {  
+                   "function":"turnOnFan",
+                   "params":[  
+                      {  
+                         "name":"setLevel",
+                         "value":30
+                      }
+                   ]
+                }
+             ]
+          }
+       ]
+    }
+
+    ```
+   - Breaking this down into english, this is a JSON object containing: 
+      - "name", this is the name of the trigger description
+      - "conditions", this is an array of condition objects
+         - a "condition" object has:
+           - "type", this is the datatype this condition acts on, e.g. light, sound, etc.
+           - "operator", this is the comparison operator, e.g. < > <= >= =
+           - "value", this is the value to compare
+           - "valueType", the values type (is this necessary?)
+           - and EITHER:
+             - another "condition" object. This indicates another condition must be evaluated before the condition is true
+           - OR: 
+             - an "actions" array. This is an array of "action" objects. This indicates that once the condition is true, execute these actions
+             - "actions" are either local, or remote:
+               - local has:
+                  - "function", the name of the local function to call
+                  - "params", this is an array of "params", for example
+                    ```
+                      {  
+                         "name":"setLevel",
+                         "value":30
+                      }
+                    ```
+                     Where "name" is the parameter's name, and "value" is its value
+               - remote has: 
+                  - "url", this is just the URL to call
+                  - "method", the http method to use,
+                  - "params", another array of params, for example
+                      ```
+                       {  
+                          "body":"Oh my god a thing happened!"
+                       }
+                      ```
+                     but this may include headers, and other http parameters.
+                     Only HTTP will be supported.
