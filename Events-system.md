@@ -141,3 +141,13 @@ Here is an example of a trigger description:
                       ```
                      but this may include headers, and other http parameters.
                      Only HTTP will be supported.
+
+
+
+### Trigger Description Evaluation
+
+- Once the Django server has deserialized the JSON, checked all the actions are good, and saved it with the associated device, it will forward the JSON onto the device
+- This will be done by calling a function on the device, which will be exposed through the particle cloud.
+- This function will take the JSON description as an argument
+- This function will then use the JSON description and build a rudimentary state machine, which it will use to evaluate when conditions are met
+- When a condition 
