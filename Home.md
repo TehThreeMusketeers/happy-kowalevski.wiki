@@ -28,6 +28,13 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 - From last sprint:
   - Add ability to fetch particle access token once logged in
   - Add ability to refresh particle access token once logged in (not urgent)
+- For this sprint:
+  - Provide the user with a mechanism for expressing trigger conditions:
+    - This means having some way to generate the JSON (below) from some UI, for a device
+  - Provide a mechanism for writing trigger descriptions to the database:
+    - This means having an endpoint to create trigger conditions for a device, and deserializing the JSON to a database
+  - Provide a mechanism that allows the control of actuators based on pre-configured trigger conditions
+    - This means having a function on the device which allows the control of an item e.g. a wifi light, exposed on the particle cloud, which the django server can call. 
 
 - Add event system, and historical data
   - Add integration to flash code onto a device once a specific deviceType has been selected.
