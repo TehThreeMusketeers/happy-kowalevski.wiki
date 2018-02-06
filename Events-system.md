@@ -146,8 +146,19 @@ Here is an example of a trigger description:
 
 ### Trigger Description Evaluation
 
-- Once the Django server has deserialized the JSON, checked all the actions are good, and saved it with the associated device, it will forward the JSON onto the device
+- Once the Django server has deserialized the JSON (sent to it from the mobile app), checked all the actions are good, and saved it with the associated device, it will forward the JSON onto the device
 - This will be done by calling a function on the device, which will be exposed through the particle cloud.
 - This function will take the JSON description as an argument
 - This function will then use the JSON description and build a rudimentary state machine, which it will use to evaluate when conditions are met
-- When a condition 
+- When a condition is met, it throws an Event with the associated Action JSON object, the trigger condition's name, and the device's ID.
+
+### Events!
+
+- An 'Event' in the eyes of the particle cloud, is simply a webhook:
+  - The device throws an event with some data
+  - The particle cloud sees this event, and calls a third party API with the associated data
+  - In our case, this third party API will be an endpoint on the django server
+  - This endpoint will receive the Action JSON, and the device's ID
+    - This should be enough information to call any third party API's as a result of the device's event
+    - It can also send a push notification to the owner's mobile app
+
