@@ -34,5 +34,8 @@ Now, onto deviceTypes...
 
 ![alt text](https://i.imgur.com/WrDC1Zl.jpg "Set device trigger")
 
-- The trigger description will be in JSON format (see Roadmap on homepage)
--  This description will be deserialized and saved with the device on the django server. It will also check any actions in the description are available on the deviceType it is associated with.
+- The trigger description will be in JSON format (see below)
+- This description will be deserialized and saved with the device on the django server. It will also check any local functions called by trigger actions are available on the device it is associated with.
+
+### Trigger Description 
+ 
