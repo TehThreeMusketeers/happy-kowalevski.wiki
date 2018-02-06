@@ -103,7 +103,8 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
     ```
     - When a DeviceCondition is met, its associated action needs to be executed
-      - The photon will fire an event with the JSON - including the associated actions - it was initially configured with. 
+      - The photon will fire an event with the JSON Action - of associated condition - it was initially configured with. 
+      - The photon itself will handle any local actions (i.e. call local functions)
       - This event will include the device's ID
       - The particle cloud will then call an endpoint on the django server that will handle the event
       - The django server will go through all actions in the list and make the appropriate calls.
