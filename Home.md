@@ -19,9 +19,28 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `GET /api/v1/devices/{id}/` - gets a specific device
 
-`POST /api/v1/devices/types/` - creates a DeviceType (global at the moment, won't be in future)
+`POST /api/v1/devices/types/` - creates a DeviceType (any user at the moment, won't be in future)
 
 `GET /api/v1/devices/types/` - gets a list of DeviceTypes 
+
+## To implement this sprint
+
+`POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected)
+`POST /api/v1/devices/types/` - Add functions to deviceTypes
+`GET /api/v1/accounts/particletoken/` - Allow user to get access token once logged in
+`POST /api/v1/devices/groups/` - Endpoint to create a group of devices, should return group ID
+`POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
+`GET /api/v1/devices/{id}/triggers/{id}/config/` - Return JSON photon uses to configure itself
+`POST /api/v1/events/` - Called by particle cloud to trigger an event
+
+- Add simple firmware to particle cloud, modify deviceTypes entity to include link to this.
+- GETter to get particletoken once logged in
+- We need groups. Create a group, photons can only belong to 1 group. (for the moment)
+   - A group is created by POSTing a JSON list of photon id's, and possible states for the group, to the endpoint, and returns an ID
+   - A group can only have one trigger (for the moment)
+
+
+
 
 ## Roadmap
 
