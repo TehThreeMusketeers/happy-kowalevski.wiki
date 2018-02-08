@@ -37,6 +37,8 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `GET /api/v1/devices/{id}/triggers/{id}/config/` - Return JSON photon uses to configure itself
 
+`GET /api/v1/devices/{id}/states/` - Gets a device's state
+
 `POST /api/v1/events/` - Called by particle cloud to trigger an event
 
 - Add simple firmware to particle cloud, modify deviceTypes entity to include link to this.
