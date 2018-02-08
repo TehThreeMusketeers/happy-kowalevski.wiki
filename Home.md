@@ -46,39 +46,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
     ```
     {  
        "name":"TriggerName",
-       "conditions":[  
-          {  
-             "type":"sound",
-             "operator":"<",
-             "value":30,
-             "valueType":"integer",
-             "condition":{  
-                "type":"light",
-                "operator":">=",
-                "value":20,
-                "valueType":"integer",
-                "actions":[  
-                   {  
-                      "url":"http://twitter.com/api/send/my/tweet",
-                      "method":"post",
-                      "params":[  
-                         {  
-                            "body":"Oh my god a thing happened!"
-                         }
-                      ]
-                   },
-                   {  
-                      "function":"turnOnFan",
-                      "params":[  
-                         {  
-                            "name":"setLevel",
-                            "value":30
-                         }
-                      ]
-                   }
-                ]
-             }
-          },
+       "condition" :  
           {  
              "type":"humid",
              "operator":"=",
