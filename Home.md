@@ -25,11 +25,11 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 ## To implement this sprint
 
-`POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected)
+`POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected) Need working photon...
 
-`POST /api/v1/devices/types/` - Add functions to deviceTypes
+`POST /api/v1/devices/types/` - Add functions to deviceTypes DONE, more todo? Need working photon...
 
-`GET /api/v1/accounts/particletoken/` - Allow user to get access token once logged in
+~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in : DONE Added to `POST /api/v1/accounts/session/ response, now contains 'access_token'.
 
 `POST /api/v1/devices/groups/` - Endpoint to create a group of devices, should return group ID
 
