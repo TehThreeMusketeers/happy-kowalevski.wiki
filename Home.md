@@ -29,7 +29,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/types/` - Add functions to deviceTypes DONE, more todo? Need working photon...
 
-~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in : DONE Added to `POST /api/v1/accounts/session/ response, now contains 'access_token'.
+~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in : DONE Added to `POST /api/v1/accounts/session/` response, now contains 'access_token'.
 
 `POST /api/v1/devices/groups/` - Endpoint to create a group of devices, should return group ID
 
