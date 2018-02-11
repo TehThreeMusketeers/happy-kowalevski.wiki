@@ -50,15 +50,13 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 - Add simple firmware to particle cloud, modify deviceTypes entity to include link to this.
 
-- GETter to get particletoken once logged in
+- ~~GETter to get particletoken once logged in~~
 
 - We need groups. Create a group, photons can only belong to 1 group. (for the moment)
 
-   - A group is created by POSTing a JSON list of photon id's, and possible states for the group, to the endpoint, and returns an ID
+   - A group is created by POSTing a JSON list of photon id's, ~~and possible states for the group~~, to the endpoint, and returns an ID
 
-   - A group can only have one trigger (for the moment)
-
-
+   - A group can only have one trigger (ability to evaluate more than one condition will be added in future)
 
 
 ## Roadmap
