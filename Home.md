@@ -39,9 +39,12 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
-`GET /api/v1/devices/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
+   - `GET /api/v1/devices/groups/triggers/operators/` - List of operators "<, >, =, !="
+   - `GET /api/v1/devices/datatypes/` - List of datatypes, e.g. "light, sound, temp..." 
 
-`GET /api/v1/devices/{id}/states/` - Gets a device's state
+`GET /api/v1/devices/groups/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
+
+`GET /api/v1/devices/groups/{id}/states/` - Gets a group's state
 
 `POST /api/v1/events/` - Called by particle cloud to trigger an event
 
