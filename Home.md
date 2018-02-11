@@ -39,7 +39,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
-`GET /api/v1/devices/{id}/triggers/{id}/config/` - Return JSON photon uses to configure itself
+`GET /api/v1/devices/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
 
 `GET /api/v1/devices/{id}/states/` - Gets a device's state
 
