@@ -27,17 +27,15 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected) Need working photon...
 
-`POST /api/v1/devices/types/` - Add functions to deviceTypes
- **DONE**, more todo? Need working photon...
+✓ `POST /api/v1/devices/types/` - Add functions to deviceTypes - more todo? Need working photon...
 
-~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in : DONE Added to `POST /api/v1/accounts/session/` response, now contains 'access_token'.
+✓  ~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in. Added to `POST /api/v1/accounts/session/` response, now contains 'access_token'.
 
-`POST /api/v1/devices/groups/` - Endpoint to create a group of devices, should return group ID
-**DONE**
+✓ `POST /api/v1/devices/groups/` - Endpoint to create a group of devices, should return group ID
 
-`POST /api/v1/devices/groups/types/` - Endpoint to create a type of group. This will be done by an admin
+✓ `POST /api/v1/devices/groups/types/` - Endpoint to create a type of group. This will be done by an admin
 
-`GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states that group has.
+✓ `GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states that group has.
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
