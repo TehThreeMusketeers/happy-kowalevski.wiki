@@ -35,12 +35,12 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 ✓ `POST /api/v1/devices/groups/types/` - Endpoint to create a type of group. This will be done by an admin
 
-✓ `GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states that group has.
+✓ `GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states & variables that group has.
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
    - `GET /api/v1/devices/groups/triggers/operators/` - List of operators "<, >, =, !="
-   - `GET /api/v1/devices/datatypes/` - List of datatypes, e.g. "light, sound, temp..." 
+   - ~~`GET /api/v1/devices/groups/types/{id}/variables/`~~ - List of datatypes this group requires, e.g. "light, sound, temp..." Combined with GET group type (now returns a group's states and variables)
 
 `GET /api/v1/devices/groups/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
 
