@@ -88,6 +88,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
              "operator":"=",
              "value":20,
              "valueType":"integer",
+             "state" : "ARMED",
              "actions":[  
                 {  
                    "url":"http://twitter.com/api/send/my/tweet",
