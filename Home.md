@@ -35,7 +35,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 ✓ `POST /api/v1/devices/groups/types/` - Endpoint to create a type of group. This will be done by an admin
 
-✓ `GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states & variables that group has.
+✓ `GET /api/v1/devices/groups/types/{id}/` - Endpoint to get a group type. Returns list of states & variables that group type has.
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
