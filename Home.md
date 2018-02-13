@@ -27,6 +27,8 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected) Need working photon...
 
+`PUT /api/v1/devices/{id}/` - Add route & flash when deviceType changes
+
 ✓ `POST /api/v1/devices/types/` - Add functions to deviceTypes - more todo? Need working photon...
 
 ✓  ~~`GET /api/v1/accounts/particletoken/`~~ - Allow user to get access token once logged in. Added to `POST /api/v1/accounts/session/` response, now contains 'access_token'.
