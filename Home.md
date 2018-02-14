@@ -46,15 +46,15 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `GET /api/v1/devices/groups/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
 
-`GET /api/v1/devices/groups/{id}/state/` - Gets a group's current state
+✓ ~~`GET /api/v1/devices/groups/{id}/state/`~~ - Gets a group's current state, simply call GET /api/v1/devices/groups/{id} to get its state. To update state, PATCH /api/v1/devices/groups/{id}
 
-`POST /api/v1/events/` - Called by particle cloud to trigger an event
+`POST /api/v1/devices/events/` - Called by particle cloud to trigger an event
 
-- Add simple firmware to particle cloud, modify deviceTypes entity to include link to this.
+- ✓ Add simple firmware to particle cloud, modify deviceTypes entity to include link to this.
 
 - ~~GETter to get particletoken once logged in~~
 
-- We need groups. Create a group, photons can only belong to 1 group. (for the moment)
+- ✓ We need groups. Create a group, photons can only belong to 1 group. (for the moment)
 
    - A group is created by POSTing a JSON list of photon id's, ~~and possible states for the group~~, to the endpoint, and returns an ID
 
