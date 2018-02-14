@@ -25,9 +25,9 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 ## To implement this sprint
 
-`POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected) Need working photon...
+✓ `POST /api/v1/devices/` - Add flashing integration for given types (flash the device when devicetype selected) Need working photon... **NOT TESTED. NEED TO ADD DEVICE WITH APP**
 
-`PUT /api/v1/devices/{id}/` - Add route & flash when deviceType changes
+✓ `PATCH /api/v1/devices/{id}/` - Add route & flash when deviceType changes
 
 ✓ `POST /api/v1/devices/types/` - Add functions to deviceTypes - more todo? Need working photon...
 
@@ -41,7 +41,7 @@ This is a fork of the Seedstars django-redux app, which we will be using as a st
 
 `POST /api/v1/devices/groups/{id}/triggers/` - Endpoint to create a trigger for a group
 
-   - `GET /api/v1/devices/groups/triggers/operators/` - List of operators "<, >, =, !="
+   - ✓ `GET /api/v1/devices/groups/triggers/operators/` - List of operators "<, >, =, !="
    - ~~`GET /api/v1/devices/groups/types/{id}/variables/`~~ - List of datatypes this group requires, e.g. "light, sound, temp..." Combined with GET group type (now returns a group's states and variables)
 
 `GET /api/v1/devices/groups/{id}/triggers/{id}/description/` - Return JSON description of trigger photon uses to configure itself
